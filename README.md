@@ -1,8 +1,8 @@
 # Everlasting-Android-Tweak-Source-Code-Repo
 
+<br><br>
 Update !! There is a new app called spectra, which is a much better fork of Everlasting Android tweak and has much more features working and more new features and looks nice too, Check it out: [Click Here](https://github.com/shreyagarwal72/Spectra)
-
-<br>
+<br><br>
 
 <img src="https://raw.githubusercontent.com/hari161008/Website-For-Everlasting-Android-Tweak/main/Everlasting%20Android%20Tweak/Assets/Everlasting%20Android%20Tweak%20Banner.png" width="100%" />
 
